@@ -41,7 +41,7 @@ No additional third-party Python libraries are required.
 4. Run the following command:
 
    ```bash
-   python bankers_algorithm_simulator_final.py
+   python Banker's_Algorithm_Simulator.py
    ```
 
 5. The Banker's Algorithm Simulator window will open.
